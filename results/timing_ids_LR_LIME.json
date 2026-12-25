@@ -1,0 +1,1 @@
+{"dataset": "ids", "model": "LR", "method": "LIME", "device": "CPU (1 core)", "n": 15, "median": 0.08788301423192024, "mean": 0.08813265232103211, "p95": 0.09028607476502656}

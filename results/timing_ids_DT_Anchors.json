@@ -1,0 +1,1 @@
+{"dataset": "ids", "model": "DT", "method": "Anchors", "device": "CPU (1 core)", "n": 15, "median": 9.554146381095052, "mean": 12.528137203572053, "p95": 25.21740765981376}

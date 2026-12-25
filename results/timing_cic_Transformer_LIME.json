@@ -1,0 +1,1 @@
+{"dataset": "cic", "model": "Transformer", "method": "LIME", "device": "NVIDIA RTX A6000", "n": 15, "median": 0.10045637749135494, "mean": 0.10036138791058745, "p95": 0.10099091660231352}

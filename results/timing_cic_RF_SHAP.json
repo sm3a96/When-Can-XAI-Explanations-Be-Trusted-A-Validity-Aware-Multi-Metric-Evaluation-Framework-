@@ -1,0 +1,1 @@
+{"dataset": "cic", "model": "RF", "method": "SHAP", "device": "CPU (1 core)", "n": 15, "median": 0.13737311214208603, "mean": 0.1359970441886357, "p95": 0.1478969182819128}

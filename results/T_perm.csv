@@ -1,0 +1,7 @@
+dataset,model,features,val_f1,below_001,near_duplicate,below_and_dup,max_drop,top
+cic,DT,71,0.9252235101870054,18,27,9,0.40462017080046986,network_packets_all_count
+cic,RF,71,0.9609393524701839,62,27,26,0.1530398670663448,network_packet_size_min
+cic,XGB,71,0.9681655406608896,36,27,17,0.1320310289401794,network_packet_size_min
+ids,DT,70,0.971875660115618,26,45,16,0.3778399356208659,destination_port
+ids,RF,70,0.9902404627181969,44,45,27,0.03491231591982924,avg_bwd_segment_size
+ids,XGB,70,0.9573163772527604,49,45,35,0.30553519858380684,destination_port

@@ -1,0 +1,142 @@
+{
+ "dataset": "ids",
+ "model": "Transformer",
+ "seed": 123,
+ "methods": [
+  "SHAP",
+  "LIME",
+  "IG",
+  "Attention"
+ ],
+ "pairs": {
+  "SHAP-LIME": {
+   "rho": 0.5652318481824848,
+   "top10": 7,
+   "flow_rho": 0.3496693483276137
+  },
+  "SHAP-IG": {
+   "rho": 0.7610989587890454,
+   "top10": 7,
+   "flow_rho": 0.3689596533945614
+  },
+  "SHAP-Attention": {
+   "rho": 0.8327034152603867,
+   "top10": 6,
+   "flow_rho": 0.40474569522256654
+  },
+  "LIME-IG": {
+   "rho": 0.2674890648907422,
+   "top10": 5,
+   "flow_rho": 0.1134415073847089
+  },
+  "LIME-Attention": {
+   "rho": 0.29899396378269616,
+   "top10": 4,
+   "flow_rho": 0.16102451037423607
+  },
+  "IG-Attention": {
+   "rho": 0.7980577458364534,
+   "top10": 7,
+   "flow_rho": 0.5045400424626748
+  }
+ },
+ "top10_jaccard": {
+  "SHAP-LIME": {
+   "n": 305,
+   "same_flow": 0.30886617259758403,
+   "other_flow": 0.2887663933961451
+  },
+  "SHAP-IG": {
+   "n": 305,
+   "same_flow": 0.28722104757480077,
+   "other_flow": 0.24642838892597813
+  },
+  "SHAP-Attention": {
+   "n": 305,
+   "same_flow": 0.30171293401765914,
+   "other_flow": 0.2358907108782762
+  },
+  "LIME-IG": {
+   "n": 305,
+   "same_flow": 0.15229644345515023,
+   "other_flow": 0.14920296314804765
+  },
+  "LIME-Attention": {
+   "n": 305,
+   "same_flow": 0.1807688465532449,
+   "other_flow": 0.16367181212433204
+  },
+  "IG-Attention": {
+   "n": 305,
+   "same_flow": 0.31713189025527244,
+   "other_flow": 0.2530685967446867
+  }
+ },
+ "shap_lime_ci": [
+  0.5154838164960278,
+  0.5956863539858285
+ ],
+ "null95": 0.19640857467994757,
+ "perm_importance": {
+  "SHAP": 0.6711873304751071,
+  "LIME": 0.5411548577141352,
+  "IG": 0.3959926502756146,
+  "Attention": 0.5497987772572782
+ },
+ "perm_top10": {
+  "SHAP": 8,
+  "LIME": 6,
+  "IG": 6,
+  "Attention": 5
+ },
+ "top10": {
+  "SHAP": [
+   "destination_port",
+   "psh_flag_count",
+   "init_win_bytes_forward",
+   "protocol",
+   "init_win_bytes_backward",
+   "min_seg_size_forward",
+   "avg_bwd_segment_size",
+   "flow_iat_max",
+   "bwd_packet_length_min",
+   "bwd_iat_min"
+  ],
+  "LIME": [
+   "destination_port",
+   "protocol",
+   "bwd_packet_length_min",
+   "fin_flag_count",
+   "avg_bwd_segment_size",
+   "min_seg_size_forward",
+   "init_win_bytes_forward",
+   "idle_mean",
+   "active_std",
+   "psh_flag_count"
+  ],
+  "IG": [
+   "destination_port",
+   "init_win_bytes_forward",
+   "min_seg_size_forward",
+   "init_win_bytes_backward",
+   "psh_flag_count",
+   "flow_iat_min",
+   "flow_iat_max",
+   "fwd_header_length",
+   "bwd_iat_total",
+   "avg_bwd_segment_size"
+  ],
+  "Attention": [
+   "destination_port",
+   "act_data_pkt_fwd",
+   "bwd_packets_per_s",
+   "init_win_bytes_forward",
+   "avg_bwd_segment_size",
+   "flow_iat_min",
+   "psh_flag_count",
+   "bwd_packet_length_max",
+   "flow_iat_max",
+   "init_win_bytes_backward"
+  ]
+ }
+}

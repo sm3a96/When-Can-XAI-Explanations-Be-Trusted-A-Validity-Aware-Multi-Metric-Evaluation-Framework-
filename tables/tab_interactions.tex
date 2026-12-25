@@ -1,0 +1,20 @@
+{\color{blue}
+\begin{tabular}{cllc}
+\toprule
+\textbf{Rank} & \textbf{Feature 1 (SHAP rank)} & \textbf{Feature 2 (SHAP rank)} & \textbf{Strength} \\
+\midrule
+\multicolumn{4}{l}{\textit{CIC-IIoT-2025}} \\
+1 & ip\_length\_min (9) & tcp\_flags\_fin\_count (6) & 0.170 \\
+2 & time\_delta\_avg (2) & time\_delta\_min (1) & 0.152 \\
+3 & packet\_size\_min (5) & window\_size\_max (23) & 0.131 \\
+4 & tcp\_flags\_std\_deviation (7) & time\_delta\_min (1) & 0.117 \\
+5 & tcp\_flags\_fin\_count (6) & time\_delta\_min (1) & 0.114 \\
+\midrule
+\multicolumn{4}{l}{\textit{IDS2025-Balanced}} \\
+1 & destination\_port (1) & init\_win\_bytes\_backward (2) & 0.212 \\
+2 & destination\_port (1) & bwd\_iat\_min (9) & 0.173 \\
+3 & flow\_duration (3) & flow\_iat\_max (14) & 0.126 \\
+4 & max\_packet\_length (15) & init\_win\_bytes\_backward (2) & 0.094 \\
+5 & flow\_duration (3) & fwd\_packet\_length\_mean (29) & 0.093 \\
+\bottomrule
+\end{tabular}}

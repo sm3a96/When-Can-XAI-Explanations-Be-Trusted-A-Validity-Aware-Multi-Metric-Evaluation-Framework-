@@ -1,227 +1,65 @@
-# When Can XAI Explanations Be Trusted?
-## A Validity-Aware Multi-Metric Evaluation Framework for Network Intrusion Detection
+# When Can Explainable Artificial Intelligence Explanations Be Trusted?
 
-[![Python 3.10](https://img.shields.io/badge/python-3.10-blue.svg)](https://www.python.org/downloads/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.4.0-orange.svg)](https://pytorch.org/)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5-green.svg)](https://scikit-learn.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+### A Validity-Aware Multi-Metric Evaluation Framework for Network Intrusion Detection
 
+Code and result files of the paper. The framework screens each configuration (explanation method, classifier, dataset) for model quality and sample size, and then measures four properties of its explanations.
 
----
+![Framework overview](figures/framework_fig.png)
 
-## Overview
+| Metric | Question |
+|---|---|
+| **EP**, Explanatory Power | Does the model lose more confidence when the named features are replaced than when random ones are? |
+| **ACT**, Actionability | Can the named features be used in Snort/Suricata rules? |
+| **EA**, Explanation Accuracy | How often does the prediction flip when the named features are replaced by real values? |
+| **FIC**, Feature Importance Consensus | Do the explanation methods agree with each other? |
 
-Explainable AI (XAI) methods are increasingly deployed in network intrusion detection systems (IDS), yet a critical question has received little systematic attention: **under what conditions do XAI evaluation metrics yield valid, statistically reliable conclusions?**
+**Validity classes.** *Reliable*: macro F1 of at least 90%, at least 100 flows, and a 95% confidence interval of the EP gain above zero. *Inconclusive*: the model is good enough, but the sample is too small or the interval is not above zero. *Base-Model-Weak*: macro F1 below 90%.
 
-This repository provides the full implementation of a **four-dimensional, validity-aware XAI evaluation framework** applied to 5 XAI methods, 6 classifier architectures, and 475,210 network flow records from two 2025 IDS benchmark datasets.
+**Scope.** Five methods (SHAP, LIME, Anchors, Integrated Gradients, attention), six classifiers (LR, DT, RF, XGBoost, FT-Transformer, BiLSTM), two datasets, 44 configurations, three training seeds (Anchors: one).
 
----
+## Main results
 
-## Framework Overview
+- With the main seed, 28 of the 44 configurations are Reliable and 16 are Base-Model-Weak.
+- On well-fitted models, 61 of 64 runs over three seeds beat random feature selection. The three failures are all Integrated Gradients.
+- SHAP has a higher EP than LIME for 11 of 12 model-dataset pairs (main seed).
+- LIME scores higher in ACT for 10 of 12 pairs, but SHAP leads in 9 of 12 when flag counts that are zero in the flow no longer count.
+- On well-fitted models, a list made for one flow is only slightly better than one fixed list for its class.
 
-![Four-Dimensional XAI Evaluation Framework](https://github.com/sm3a96/When-Can-XAI-Explanations-Be-Trusted-A-Validity-Aware-Multi-Metric-Evaluation-Framework-/blob/main/When%20Can%20XAI%20Explanations%20Be%20Trusted/XAI%20Evalation%20For%20IDS%20datasets%20(Explanatory%20Power%2CActionability%2CExplanation%20Accuracy)/Figures/framework_fig_v3.png)
+## Data
 
+The datasets are not part of this repository. Download them and place them in `raw/`:
 
-*Two 2025 IDS datasets feed six classifiers; five XAI methods explain their predictions, giving 38 configurations. A validity screen keeps only the Reliable (R) configurations (6 of 38) before the four metrics (EP, ACT, EA, FIC) are reported.*
-
----
-
-## Key Contributions
-
-| # | Contribution | Key Finding |
+| Dataset | Source | Place in |
 |---|---|---|
-| 1 | **Validity Classification Layer** | 84% of standard evaluation configurations fail at least one reliability precondition |
-| 2 | **Explanatory Power (EP)** | SHAP leads at *k* ≥ 10 (Cohen's *d* = 3.337); LIME leads at *k* = 5 (*d* = 1.199) |
-| 3 | **NIST-Grounded Actionability (ACT)** | Features tiered by NIST SP 800-94 and mapped to Snort/Suricata rule parameters; LIME is the only method above the random baseline on both datasets |
-| 4 | **Feature Importance Consensus (FIC)** | RF achieves validated consensus (FIC = 0.52–0.56, *ρ* > 0.91 vs MDI); BiLSTM shows near-zero consensus (FIC = 0.061) |
-| 5 | **SHAP Interaction Analysis** | Identifies compound attack signatures invisible to single-feature methods |
-| 6 | **Computational Feasibility** | DL-SHAP requires 18–30 s/sample (infeasible); TreeSHAP ≤ 0.036 s and IG ≤ 0.001 s are real-time viable |
+| CIC-IIoT-2025 (DataSense) | <https://www.unb.ca/cic/datasets/iiot-dataset-2025.html> | `raw/CIC IIoT dataset 2025/dataset/processed_files/all_attack_benign_samples/` with `attack_data/` and `benign_data/` |
+| IDS2025-Balanced | <https://data.mendeley.com/datasets/pkskt3fv3v/1> | `raw/IDS2025<any name>/<folder>/IDS2025.csv` |
 
----
+`code/build_data.py` removes duplicates and identifiers and makes the 70/15/15 split without shared records.
 
-## Four Evaluation Dimensions
-
-### 1. Explanatory Power (EP)
-Measures whether XAI-ranked features cause **greater model-confidence degradation** (under training-mean replacement) than randomly ranked features. Uses Cohen's *d* on per-instance confidence-drop scores and 95% bootstrap confidence intervals.
-
-### 2. Actionability (ACT)
-Measures whether attributed features translate into **operationally deployable Snort/Suricata rules**, using a NIST SP 800-94 three-tier taxonomy:
-- **Tier 1** (weight 1.0): Port, protocol, TCP flag — direct rule match
-- **Tier 2** (weight 0.6): Rate, size, inter-arrival time — threshold-based rule
-- **Tier 3** (weight 0.0): Statistical properties — not directly configurable
-
-### 3. Explanation Accuracy (EA)
-Evaluates prediction-flip faithfulness using **distribution-preserving perturbation** — features are replaced by values sampled from their real marginal distributions (KS-validated, 97.6% pass rate) — and Deletion-AUC via the trapezoidal rule.
-
-### 4. Feature Importance Consensus (FIC)
-Measures the disagreement problem (Krishna et al., 2022) on IDS data as the **mean pairwise Spearman rank correlation** across XAI attribution vectors. Externally validated against RF Mean Decrease Impurity (*ρ* > 0.91, *z* > 3.8 above random).
-
----
-
-## Validity Classification Layer
-
-Each configuration is classified before reporting any metric:
-
-| Class | Preconditions | Meaning |
-|---|---|---|
-| **Reliable (R)** | Macro F1 ≥ 90%, *n* ≥ 100, CI lower bound > 0 | Results are trustworthy |
-| **Inconclusive (I)** | *n* < 100 or CI crosses zero | Directional estimate only |
-| **Base-Model-Weak (W)** | Macro F1 < 90% | Metric measures model fragility, not explanation quality |
-
-> **84% of 38 standard configurations fail at least one precondition.** Only Reliable configurations contribute to cross-method rankings.
-
----
-
-## Results at a Glance
-
-| Metric | Best Method | Key Value |
-|---|---|---|
-| EP (*k* = 10, RF/CIC) | SHAP | Cohen's *d* = 3.337 |
-| EP (*k* = 5, RF/CIC) | LIME | Cohen's *d* = 1.199 |
-| ACT (both datasets) | LIME | Only method above random baseline on both |
-| EA flip rate (RF/CIC) | SHAP | 0.821 (6.9× random baseline) |
-| FIC (RF/CIC) | RF+SHAP/LIME | 0.555, *ρ*_MDI = 0.952 |
-| Timing — real-time viable | TreeSHAP (XGB) | < 0.001 s/sample |
-| Timing — infeasible | DL-SHAP (Transformer) | 30.09 s/sample |
-
----
-
-## Datasets
-
-| Dataset | Records | Features | Classes | Environment |
-|---|---|---|---|---|
-| [CIC-IIoT-2025](https://www.unb.ca/cic/datasets/iiot-dataset-2025.html) | 383,470 | 68 (preprocessed) | 8 (1 benign + 7 attacks) | IoT |
-| [IDS2025-Balanced](https://data.mendeley.com/datasets/pkskt3fv3v/1) | 91,740 | 70 (preprocessed) | 7 (balanced) | General network |
-
----
-
-## Models
-
-| Model | Type | XAI Support |
-|---|---|---|
-| Logistic Regression | Classical ML | SHAP LinearExplainer, LIME, Anchors |
-| Decision Tree | Classical ML | SHAP TreeExplainer, LIME, Anchors |
-| Random Forest | Classical ML | SHAP TreeExplainer, LIME, Anchors |
-| XGBoost | Classical ML | SHAP TreeExplainer, LIME, Anchors |
-| FT-Transformer | Deep Learning | SHAP KernelExplainer, LIME, IG, Attention |
-| BiLSTM | Deep Learning | SHAP KernelExplainer, LIME, IG, Attention |
-
-
-
----
-
-## Installation
+## Run
 
 ```bash
-# Clone the repository
-git clone https://github.com/sm3a96/When-Can-XAI-Explanations-Be-Trusted-A-Validity-Aware-Multi-Metric-Evaluation-Framework-.git
-cd When-Can-XAI-Explanations-Be-Trusted-A-Validity-Aware-Multi-Metric-Evaluation-Framework-
-
-# Create a virtual environment
-python -m venv venv
-source venv/bin/activate   # Windows: venv\Scripts\activate
-
-# Install dependencies
-pip install -r requirements.txt
+pip install -r requirements.txt     # Python 3.10
+./run_all.sh                        # everything, from the raw data to the tables and figures
 ```
 
-**Key dependencies** (the versions used for the paper; full list in `requirements.txt`):
-```
-torch==2.4.0
-scikit-learn==1.5.2
-xgboost==2.1.4
-shap==0.46.0
-lime==0.2.0.1
-anchor-exp==0.0.2.0
-captum==0.9.0
-numpy==1.26.4
-pandas==2.2.3
-scipy==1.11.4
-```
-
----
-
-## Quick Start
-
-Run from the code folder so the imports resolve:
+Anchors and the KernelExplainer runs take many hours. The explanations and results are included, so the tables and figures can be made on their own:
 
 ```bash
-cd "When Can XAI Explanations Be Trusted/XAI Evalation For IDS datasets (Explanatory Power,Actionability,Explanation Accuracy)"
+cd code
+python make_tables.py    # writes tables/
+python make_figs.py      # writes figures/
 ```
 
-```python
-from XAI_Evaluation_Metrices.Explanatory_Power_2025 import ExplanatoryPowerEvaluator2025
-from XAI_Evaluation_Metrices.Explanation_Accuracy_2025 import ExplanationAccuracyEvaluator2025
-from XAI_Evaluation_Metrices.Actionability_2025 import ActionabilityEvaluator2025
-from XAI_Evaluation_Metrices.XAI_Consensus_Score import FICScoreEvaluator
+## Files
 
-# 1. Train your model and generate explanation values
-#    explanation_dict = {"SHAP": shap_values, "LIME": lime_values, ...}
-
-# 2. Evaluate Explanatory Power
-ep_evaluator = ExplanatoryPowerEvaluator2025(model=clf)
-ep_results = ep_evaluator.evaluate(shap_values, X_test, method_name="SHAP", top_k=10)
-print(f"Cohen's d: {ep_results['cohens_d']:.3f}")
-print(f"95% CI: [{ep_results['ci_lower_95']:.3f}, {ep_results['ci_upper_95']:.3f}]")
-
-# 3. Evaluate Actionability
-act_evaluator = ActionabilityEvaluator2025(dataset_name="CIC_IIoT_2025", feature_names=feature_names)
-act_results = act_evaluator.evaluate(shap_values, X_test, method_name="SHAP")
-print(f"Mean Actionability: {act_results['mean_actionability']:.3f}")
-
-# 4. Evaluate Explanation Accuracy
-ea_evaluator = ExplanationAccuracyEvaluator2025(model=clf, X_reference=X_train)
-ea_results = ea_evaluator.evaluate(shap_values, X_test, method_name="SHAP")
-print(f"Flip Rate: {ea_results['flip_rate']:.3f}")
-print(f"D-AUC: {ea_results['deletion_auc']:.3f}")
-
-# 5. Evaluate FIC Score
-fic_evaluator = FICScoreEvaluator(feature_names=feature_names)
-fic_results = fic_evaluator.compute(explanation_dict, dataset_name="CIC_IIoT_2025")
-print(f"Global FIC: {fic_results['global_fic']:.3f}")
-```
-
----
-
-## Reproducing Paper Results
-
-```bash
-cd "When Can XAI Explanations Be Trusted/XAI Evalation For IDS datasets (Explanatory Power,Actionability,Explanation Accuracy)"
-
-# Step 1: Train all six classifiers on both datasets
-python Models/Classical_ML/Phase_1_Training_ClassicalML_2025.py
-python Models/DeepLearning/Phase_1_Training_Transformer_2025.py
-python Models/DeepLearning/Phase_1_Training_LSTM_2025.py
-
-# Step 2: Generate all XAI explanations
-python XAI_Methods/Generate_Explanations.py
-
-# Step 3: Run all four evaluation metrics
-python XAI_Evaluation_Metrices/Run_All_Metrics_2025.py
-
-# Step 4: Run analysis and generate paper figures
-python Analysis/Run_All_Analysis_2025.py
-```
-
----
-
-## Hardware
-
-All experiments were run on:
-- **GPU:** NVIDIA RTX A6000 (48 GB VRAM)
-- **Framework:** PyTorch 2.4.0+cu124
-- **OS:** Ubuntu 22.04
-
-Classical ML models (scikit-learn) were trained on CPU. Deep learning models required GPU for both training and SHAP KernelExplainer.
-
----
-
-## Citation
-
-If you use this framework or datasets in your research, please cite:
-
-
-
----
-
-
+| Path | Content |
+|---|---|
+| `code/build_data.py`, `train.py`, `explain.py` | Data, models, explanations |
+| `code/metrics.py`, `fic.py`, `summarize.py` | EP, ACT, EA, FIC, validity classes, tests between methods |
+| `code/fills.py` | Four replacement values, and one fixed list per class |
+| `code/extra.py`, `extra_checks.py` | LIME stability, SHAP interactions, zero flags, rule test |
+| `code/tiers.py` | Actionability tier of every feature |
+| `explanations/` | Attributions of every method, one file per model and seed |
+| `results/` | All numbers behind the paper |
+| `tables/`, `figures/` | Tables and figures of the paper and its supplement |

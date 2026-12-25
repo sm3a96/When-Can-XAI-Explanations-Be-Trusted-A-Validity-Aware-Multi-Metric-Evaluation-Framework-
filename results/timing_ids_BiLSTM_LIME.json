@@ -1,0 +1,1 @@
+{"dataset": "ids", "model": "BiLSTM", "method": "LIME", "device": "NVIDIA RTX A6000", "n": 15, "median": 0.08748075924813747, "mean": 0.08778436056205205, "p95": 0.09020986184477806}

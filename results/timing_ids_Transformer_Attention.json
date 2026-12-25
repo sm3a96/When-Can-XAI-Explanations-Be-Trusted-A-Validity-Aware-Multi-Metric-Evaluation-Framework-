@@ -1,0 +1,1 @@
+{"dataset": "ids", "model": "Transformer", "method": "Attention", "device": "NVIDIA RTX A6000", "n": 15, "median": 0.005821289494633675, "mean": 0.005843187549284526, "p95": 0.006059899926185608}

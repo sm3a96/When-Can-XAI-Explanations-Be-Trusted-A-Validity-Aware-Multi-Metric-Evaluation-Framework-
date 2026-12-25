@@ -1,0 +1,1 @@
+{"dataset": "cic", "model": "Transformer", "method": "Anchors", "device": "NVIDIA RTX A6000", "n": 15, "median": 19.070989280939102, "mean": 21.2573962988598, "p95": 36.906125519052146}

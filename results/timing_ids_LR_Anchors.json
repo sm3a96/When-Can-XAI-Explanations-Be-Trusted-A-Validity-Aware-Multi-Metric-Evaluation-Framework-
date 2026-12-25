@@ -1,0 +1,1 @@
+{"dataset": "ids", "model": "LR", "method": "Anchors", "device": "CPU (1 core)", "n": 15, "median": 13.672881381586194, "mean": 14.870261610352568, "p95": 23.79440441932529}

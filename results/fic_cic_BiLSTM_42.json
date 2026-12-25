@@ -1,0 +1,142 @@
+{
+ "dataset": "cic",
+ "model": "BiLSTM",
+ "seed": 42,
+ "methods": [
+  "SHAP",
+  "LIME",
+  "IG",
+  "Attention"
+ ],
+ "pairs": {
+  "SHAP-LIME": {
+   "rho": 0.3474513749161636,
+   "top10": 3,
+   "flow_rho": 0.04621193578321099
+  },
+  "SHAP-IG": {
+   "rho": 0.6661636485580147,
+   "top10": 6,
+   "flow_rho": 0.36002052657718486
+  },
+  "SHAP-Attention": {
+   "rho": 0.19802146210596913,
+   "top10": 3,
+   "flow_rho": 0.06183057789527399
+  },
+  "LIME-IG": {
+   "rho": 0.22270288397048957,
+   "top10": 3,
+   "flow_rho": -0.007189535231182492
+  },
+  "LIME-Attention": {
+   "rho": 0.1571428571428571,
+   "top10": 2,
+   "flow_rho": 0.05884414822266934
+  },
+  "IG-Attention": {
+   "rho": 0.2276659959758551,
+   "top10": 3,
+   "flow_rho": 0.05760601611851726
+  }
+ },
+ "top10_jaccard": {
+  "SHAP-LIME": {
+   "n": 400,
+   "same_flow": 0.12538751904270481,
+   "other_flow": 0.1141068187058899
+  },
+  "SHAP-IG": {
+   "n": 400,
+   "same_flow": 0.2732096240532773,
+   "other_flow": 0.1831001036287414
+  },
+  "SHAP-Attention": {
+   "n": 400,
+   "same_flow": 0.12812656877865858,
+   "other_flow": 0.12921291303295948
+  },
+  "LIME-IG": {
+   "n": 400,
+   "same_flow": 0.135873840426859,
+   "other_flow": 0.12482069946737129
+  },
+  "LIME-Attention": {
+   "n": 400,
+   "same_flow": 0.08263073785519605,
+   "other_flow": 0.08092684435447593
+  },
+  "IG-Attention": {
+   "n": 400,
+   "same_flow": 0.11170521987472454,
+   "other_flow": 0.10156579230882636
+  }
+ },
+ "shap_lime_ci": [
+  0.2818569751844399,
+  0.38249832327297106
+ ],
+ "null95": 0.2012223340040241,
+ "perm_importance": {
+  "SHAP": 0.8756203890006706,
+  "LIME": 0.4017102615694165,
+  "IG": 0.5603621730382293,
+  "Attention": 0.3289067739771964
+ },
+ "perm_top10": {
+  "SHAP": 7,
+  "LIME": 3,
+  "IG": 6,
+  "Attention": 5
+ },
+ "top10": {
+  "SHAP": [
+   "network_packets_dst_count",
+   "network_ports_all_count",
+   "network_packets_all_count",
+   "network_ports_dst_count",
+   "network_ports_src_count",
+   "network_macs_all_count",
+   "network_mss_avg",
+   "network_mss_max",
+   "network_window_size_std_deviation",
+   "network_macs_dst_count"
+  ],
+  "LIME": [
+   "network_header_length_std_deviation",
+   "network_mss_std_deviation",
+   "network_header_length_min",
+   "network_tcp_flags_fin_count",
+   "network_ports_all_count",
+   "network_tcp_flags_urg_count",
+   "network_fragmented_packets",
+   "network_ports_dst_count",
+   "network_packets_dst_count",
+   "network_ip_flags_min"
+  ],
+  "IG": [
+   "network_packet_size_avg",
+   "network_packet_size_max",
+   "network_ports_all_count",
+   "network_packet_size_min",
+   "network_ports_dst_count",
+   "network_packets_all_count",
+   "network_window_size_std_deviation",
+   "network_header_length_avg",
+   "network_packets_dst_count",
+   "network_macs_all_count"
+  ],
+  "Attention": [
+   "network_payload_length_std_deviation",
+   "network_payload_length_min",
+   "network_ports_all_count",
+   "network_payload_length_max",
+   "network_window_size_max",
+   "network_window_size_min",
+   "network_ports_dst_count",
+   "network_packets_all_count",
+   "network_packet_size_std_deviation",
+   "network_payload_length_avg"
+  ]
+ }
+}

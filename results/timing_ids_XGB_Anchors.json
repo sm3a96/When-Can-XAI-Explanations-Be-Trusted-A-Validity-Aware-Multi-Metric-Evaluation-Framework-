@@ -1,0 +1,1 @@
+{"dataset": "ids", "model": "XGB", "method": "Anchors", "device": "CPU (1 core)", "n": 15, "median": 18.28212208300829, "mean": 20.691127197284782, "p95": 34.872523347660895}

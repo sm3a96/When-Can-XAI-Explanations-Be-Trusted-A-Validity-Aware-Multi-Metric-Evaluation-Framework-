@@ -1,0 +1,62 @@
+{
+ "dataset": "cic",
+ "model": "LR",
+ "seed": 42,
+ "methods": [
+  "SHAP",
+  "LIME"
+ ],
+ "pairs": {
+  "SHAP-LIME": {
+   "rho": 0.31973775770538226,
+   "top10": 2,
+   "flow_rho": 0.30532306609947996
+  }
+ },
+ "top10_jaccard": {
+  "SHAP-LIME": {
+   "n": 400,
+   "same_flow": 0.22600734254565524,
+   "other_flow": 0.18369566639071283
+  }
+ },
+ "shap_lime_ci": [
+  0.27763269310745226,
+  0.3588829551011023
+ ],
+ "null95": 0.1964260263820403,
+ "perm_importance": {
+  "SHAP": 0.8449936703320962,
+  "LIME": 0.24218645204560693
+ },
+ "perm_top10": {
+  "SHAP": 6,
+  "LIME": 1
+ },
+ "top10": {
+  "SHAP": [
+   "network_payload_length_std_deviation",
+   "network_ip_length_avg",
+   "network_packets_all_count",
+   "network_window_size_std_deviation",
+   "network_ips_dst_count",
+   "network_protocols_dst_count",
+   "network_payload_length_avg",
+   "network_ips_all_count",
+   "network_packets_dst_count",
+   "network_ports_dst_count"
+  ],
+  "LIME": [
+   "network_tcp_flags_urg_count",
+   "network_mss_std_deviation",
+   "network_fragmentation_score",
+   "network_header_length_min",
+   "network_ip_length_avg",
+   "network_header_length_std_deviation",
+   "network_fragmented_packets",
+   "network_header_length_max",
+   "network_ports_dst_count",
+   "network_header_length_avg"
+  ]
+ }
+}

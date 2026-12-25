@@ -1,0 +1,1 @@
+{"dataset": "cic", "model": "XGB", "method": "LIME", "device": "CPU (1 core)", "n": 15, "median": 0.14843029715120792, "mean": 0.14850182086229324, "p95": 0.15028638914227485}

@@ -1,0 +1,1 @@
+{"dataset": "cic", "model": "DT", "method": "LIME", "device": "CPU (1 core)", "n": 15, "median": 0.07894737087190151, "mean": 0.07894376558916909, "p95": 0.07960368767380714}

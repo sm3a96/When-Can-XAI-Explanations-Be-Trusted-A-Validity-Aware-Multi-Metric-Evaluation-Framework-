@@ -1,0 +1,77 @@
+{
+ "dataset": "cic",
+ "n": 400,
+ "pairs": [
+  {
+   "a": "network_ip_length_min",
+   "b": "network_tcp_flags_fin_count",
+   "strength": 0.16971392929553986,
+   "rank_a": 9,
+   "rank_b": 6
+  },
+  {
+   "a": "network_time_delta_avg",
+   "b": "network_time_delta_min",
+   "strength": 0.1522480696439743,
+   "rank_a": 2,
+   "rank_b": 1
+  },
+  {
+   "a": "network_packet_size_min",
+   "b": "network_window_size_max",
+   "strength": 0.13111501932144165,
+   "rank_a": 5,
+   "rank_b": 23
+  },
+  {
+   "a": "network_tcp_flags_std_deviation",
+   "b": "network_time_delta_min",
+   "strength": 0.11748082935810089,
+   "rank_a": 7,
+   "rank_b": 1
+  },
+  {
+   "a": "network_tcp_flags_fin_count",
+   "b": "network_time_delta_min",
+   "strength": 0.11353631317615509,
+   "rank_a": 6,
+   "rank_b": 1
+  },
+  {
+   "a": "network_time_delta_avg",
+   "b": "network_time_delta_max",
+   "strength": 0.11304426193237305,
+   "rank_a": 2,
+   "rank_b": 11
+  },
+  {
+   "a": "network_time_delta_avg",
+   "b": "network_time_delta_std_deviation",
+   "strength": 0.10398166626691818,
+   "rank_a": 2,
+   "rank_b": 13
+  },
+  {
+   "a": "network_time_delta_avg",
+   "b": "network_window_size_std_deviation",
+   "strength": 0.09598565101623535,
+   "rank_a": 2,
+   "rank_b": 3
+  },
+  {
+   "a": "network_macs_dst_count",
+   "b": "network_packets_dst_count",
+   "strength": 0.09370820224285126,
+   "rank_a": 25,
+   "rank_b": 4
+  },
+  {
+   "a": "network_interval_packets",
+   "b": "network_ttl_min",
+   "strength": 0.09260820597410202,
+   "rank_a": 17,
+   "rank_b": 8
+  }
+ ],
+ "share_offdiag": 0.596989631652832
+}

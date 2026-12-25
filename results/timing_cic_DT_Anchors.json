@@ -1,0 +1,1 @@
+{"dataset": "cic", "model": "DT", "method": "Anchors", "device": "CPU (1 core)", "n": 15, "median": 6.303486371412873, "mean": 6.512567505772624, "p95": 12.200469675660134}

@@ -1,0 +1,66 @@
+{
+ "dataset": "ids",
+ "model": "RF",
+ "seed": 123,
+ "methods": [
+  "SHAP",
+  "LIME"
+ ],
+ "pairs": {
+  "SHAP-LIME": {
+   "rho": 0.6894645216301062,
+   "top10": 4,
+   "flow_rho": 0.4622966569976042
+  }
+ },
+ "top10_jaccard": {
+  "SHAP-LIME": {
+   "n": 305,
+   "same_flow": 0.22814188749325526,
+   "other_flow": 0.21327739272519253
+  }
+ },
+ "shap_lime_ci": [
+  0.6507851525500757,
+  0.7194892790869234
+ ],
+ "null95": 0.19989764586230632,
+ "perm_importance": {
+  "SHAP": 0.6033879414803636,
+  "LIME": 0.3293755360137079
+ },
+ "perm_top10": {
+  "SHAP": 5,
+  "LIME": 1
+ },
+ "mdi": {
+  "SHAP": 0.986807572523358,
+  "LIME": 0.6329860291207932
+ },
+ "top10": {
+  "SHAP": [
+   "destination_port",
+   "packet_length_mean",
+   "bwd_packets_per_s",
+   "average_packet_size",
+   "flow_iat_max",
+   "total_length_of_fwd_packets",
+   "bwd_packet_length_mean",
+   "flow_duration",
+   "init_win_bytes_backward",
+   "packet_length_std"
+  ],
+  "LIME": [
+   "destination_port",
+   "bwd_packet_length_std",
+   "total_length_of_fwd_packets",
+   "bwd_packet_length_max",
+   "psh_flag_count",
+   "packet_length_mean",
+   "bwd_packet_length_min",
+   "bwd_packet_length_mean",
+   "total_backward_packets",
+   "subflow_fwd_bytes"
+  ]
+ }
+}

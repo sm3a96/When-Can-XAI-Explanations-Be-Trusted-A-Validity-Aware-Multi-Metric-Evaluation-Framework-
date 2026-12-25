@@ -1,0 +1,177 @@
+dataset,model,method,n,full,same,above,below
+cic,BiLSTM,Anchors,25,not separable,0.89,0.1,0.01
+cic,BiLSTM,Anchors,50,not separable,0.79,0.2,0.01
+cic,BiLSTM,Anchors,100,not separable,0.82,0.18,0.0
+cic,BiLSTM,Anchors,200,not separable,0.84,0.16,0.0
+cic,BiLSTM,Attention,25,not separable,0.97,0.02,0.01
+cic,BiLSTM,Attention,50,not separable,0.97,0.01,0.02
+cic,BiLSTM,Attention,100,not separable,1.0,0.0,0.0
+cic,BiLSTM,Attention,200,not separable,1.0,0.0,0.0
+cic,BiLSTM,IG,25,not separable,0.93,0.04,0.03
+cic,BiLSTM,IG,50,not separable,0.99,0.01,0.0
+cic,BiLSTM,IG,100,not separable,0.98,0.0,0.02
+cic,BiLSTM,IG,200,not separable,1.0,0.0,0.0
+cic,BiLSTM,LIME,25,above,0.49,0.49,0.0
+cic,BiLSTM,LIME,50,above,0.71,0.71,0.0
+cic,BiLSTM,LIME,100,above,0.94,0.94,0.0
+cic,BiLSTM,LIME,200,above,1.0,1.0,0.0
+cic,BiLSTM,SHAP,25,above,0.92,0.92,0.0
+cic,BiLSTM,SHAP,50,above,1.0,1.0,0.0
+cic,BiLSTM,SHAP,100,above,1.0,1.0,0.0
+cic,BiLSTM,SHAP,200,above,1.0,1.0,0.0
+cic,DT,Anchors,25,above,0.26,0.26,0.0
+cic,DT,Anchors,50,above,0.44,0.44,0.0
+cic,DT,Anchors,100,above,0.78,0.78,0.0
+cic,DT,Anchors,200,above,0.99,0.99,0.0
+cic,DT,LIME,25,above,0.92,0.92,0.0
+cic,DT,LIME,50,above,1.0,1.0,0.0
+cic,DT,LIME,100,above,1.0,1.0,0.0
+cic,DT,LIME,200,above,1.0,1.0,0.0
+cic,DT,SHAP,25,above,1.0,1.0,0.0
+cic,DT,SHAP,50,above,1.0,1.0,0.0
+cic,DT,SHAP,100,above,1.0,1.0,0.0
+cic,DT,SHAP,200,above,1.0,1.0,0.0
+cic,LR,Anchors,25,above,1.0,1.0,0.0
+cic,LR,Anchors,50,above,1.0,1.0,0.0
+cic,LR,Anchors,100,above,1.0,1.0,0.0
+cic,LR,Anchors,200,above,1.0,1.0,0.0
+cic,LR,LIME,25,above,0.91,0.91,0.0
+cic,LR,LIME,50,above,1.0,1.0,0.0
+cic,LR,LIME,100,above,1.0,1.0,0.0
+cic,LR,LIME,200,above,1.0,1.0,0.0
+cic,LR,SHAP,25,above,1.0,1.0,0.0
+cic,LR,SHAP,50,above,1.0,1.0,0.0
+cic,LR,SHAP,100,above,1.0,1.0,0.0
+cic,LR,SHAP,200,above,1.0,1.0,0.0
+cic,RF,Anchors,25,above,0.89,0.89,0.0
+cic,RF,Anchors,50,above,0.98,0.98,0.0
+cic,RF,Anchors,100,above,1.0,1.0,0.0
+cic,RF,Anchors,200,above,1.0,1.0,0.0
+cic,RF,LIME,25,above,1.0,1.0,0.0
+cic,RF,LIME,50,above,1.0,1.0,0.0
+cic,RF,LIME,100,above,1.0,1.0,0.0
+cic,RF,LIME,200,above,1.0,1.0,0.0
+cic,RF,SHAP,25,above,1.0,1.0,0.0
+cic,RF,SHAP,50,above,1.0,1.0,0.0
+cic,RF,SHAP,100,above,1.0,1.0,0.0
+cic,RF,SHAP,200,above,1.0,1.0,0.0
+cic,Transformer,Anchors,25,above,0.74,0.74,0.0
+cic,Transformer,Anchors,50,above,0.96,0.96,0.0
+cic,Transformer,Anchors,100,above,1.0,1.0,0.0
+cic,Transformer,Anchors,200,above,1.0,1.0,0.0
+cic,Transformer,Attention,25,above,0.75,0.75,0.0
+cic,Transformer,Attention,50,above,0.96,0.96,0.0
+cic,Transformer,Attention,100,above,1.0,1.0,0.0
+cic,Transformer,Attention,200,above,1.0,1.0,0.0
+cic,Transformer,IG,25,above,0.96,0.96,0.0
+cic,Transformer,IG,50,above,1.0,1.0,0.0
+cic,Transformer,IG,100,above,1.0,1.0,0.0
+cic,Transformer,IG,200,above,1.0,1.0,0.0
+cic,Transformer,LIME,25,above,1.0,1.0,0.0
+cic,Transformer,LIME,50,above,1.0,1.0,0.0
+cic,Transformer,LIME,100,above,1.0,1.0,0.0
+cic,Transformer,LIME,200,above,1.0,1.0,0.0
+cic,Transformer,SHAP,25,above,1.0,1.0,0.0
+cic,Transformer,SHAP,50,above,1.0,1.0,0.0
+cic,Transformer,SHAP,100,above,1.0,1.0,0.0
+cic,Transformer,SHAP,200,above,1.0,1.0,0.0
+cic,XGB,Anchors,25,above,0.54,0.54,0.0
+cic,XGB,Anchors,50,above,0.86,0.86,0.0
+cic,XGB,Anchors,100,above,0.99,0.99,0.0
+cic,XGB,Anchors,200,above,1.0,1.0,0.0
+cic,XGB,LIME,25,above,0.99,0.99,0.0
+cic,XGB,LIME,50,above,1.0,1.0,0.0
+cic,XGB,LIME,100,above,1.0,1.0,0.0
+cic,XGB,LIME,200,above,1.0,1.0,0.0
+cic,XGB,SHAP,25,above,1.0,1.0,0.0
+cic,XGB,SHAP,50,above,1.0,1.0,0.0
+cic,XGB,SHAP,100,above,1.0,1.0,0.0
+cic,XGB,SHAP,200,above,1.0,1.0,0.0
+ids,BiLSTM,Anchors,25,not separable,0.94,0.04,0.02
+ids,BiLSTM,Anchors,50,not separable,0.97,0.01,0.02
+ids,BiLSTM,Anchors,100,not separable,0.99,0.01,0.0
+ids,BiLSTM,Anchors,200,not separable,1.0,0.0,0.0
+ids,BiLSTM,Attention,25,below,0.2,0.0,0.2
+ids,BiLSTM,Attention,50,below,0.35,0.0,0.35
+ids,BiLSTM,Attention,100,below,0.75,0.0,0.75
+ids,BiLSTM,Attention,200,below,1.0,0.0,1.0
+ids,BiLSTM,IG,25,not separable,0.94,0.04,0.02
+ids,BiLSTM,IG,50,not separable,0.98,0.02,0.0
+ids,BiLSTM,IG,100,not separable,0.97,0.03,0.0
+ids,BiLSTM,IG,200,not separable,0.98,0.02,0.0
+ids,BiLSTM,LIME,25,above,0.98,0.98,0.0
+ids,BiLSTM,LIME,50,above,1.0,1.0,0.0
+ids,BiLSTM,LIME,100,above,1.0,1.0,0.0
+ids,BiLSTM,LIME,200,above,1.0,1.0,0.0
+ids,BiLSTM,SHAP,25,above,0.78,0.78,0.0
+ids,BiLSTM,SHAP,50,above,0.97,0.97,0.0
+ids,BiLSTM,SHAP,100,above,1.0,1.0,0.0
+ids,BiLSTM,SHAP,200,above,1.0,1.0,0.0
+ids,DT,Anchors,25,above,0.91,0.91,0.0
+ids,DT,Anchors,50,above,1.0,1.0,0.0
+ids,DT,Anchors,100,above,1.0,1.0,0.0
+ids,DT,Anchors,200,above,1.0,1.0,0.0
+ids,DT,LIME,25,above,1.0,1.0,0.0
+ids,DT,LIME,50,above,1.0,1.0,0.0
+ids,DT,LIME,100,above,1.0,1.0,0.0
+ids,DT,LIME,200,above,1.0,1.0,0.0
+ids,DT,SHAP,25,above,1.0,1.0,0.0
+ids,DT,SHAP,50,above,1.0,1.0,0.0
+ids,DT,SHAP,100,above,1.0,1.0,0.0
+ids,DT,SHAP,200,above,1.0,1.0,0.0
+ids,LR,Anchors,25,above,1.0,1.0,0.0
+ids,LR,Anchors,50,above,1.0,1.0,0.0
+ids,LR,Anchors,100,above,1.0,1.0,0.0
+ids,LR,Anchors,200,above,1.0,1.0,0.0
+ids,LR,LIME,25,above,1.0,1.0,0.0
+ids,LR,LIME,50,above,1.0,1.0,0.0
+ids,LR,LIME,100,above,1.0,1.0,0.0
+ids,LR,LIME,200,above,1.0,1.0,0.0
+ids,LR,SHAP,25,above,1.0,1.0,0.0
+ids,LR,SHAP,50,above,1.0,1.0,0.0
+ids,LR,SHAP,100,above,1.0,1.0,0.0
+ids,LR,SHAP,200,above,1.0,1.0,0.0
+ids,RF,Anchors,25,above,0.88,0.88,0.0
+ids,RF,Anchors,50,above,1.0,1.0,0.0
+ids,RF,Anchors,100,above,1.0,1.0,0.0
+ids,RF,Anchors,200,above,1.0,1.0,0.0
+ids,RF,LIME,25,above,1.0,1.0,0.0
+ids,RF,LIME,50,above,1.0,1.0,0.0
+ids,RF,LIME,100,above,1.0,1.0,0.0
+ids,RF,LIME,200,above,1.0,1.0,0.0
+ids,RF,SHAP,25,above,1.0,1.0,0.0
+ids,RF,SHAP,50,above,1.0,1.0,0.0
+ids,RF,SHAP,100,above,1.0,1.0,0.0
+ids,RF,SHAP,200,above,1.0,1.0,0.0
+ids,Transformer,Anchors,25,above,1.0,1.0,0.0
+ids,Transformer,Anchors,50,above,1.0,1.0,0.0
+ids,Transformer,Anchors,100,above,1.0,1.0,0.0
+ids,Transformer,Anchors,200,above,1.0,1.0,0.0
+ids,Transformer,Attention,25,above,1.0,1.0,0.0
+ids,Transformer,Attention,50,above,1.0,1.0,0.0
+ids,Transformer,Attention,100,above,1.0,1.0,0.0
+ids,Transformer,Attention,200,above,1.0,1.0,0.0
+ids,Transformer,IG,25,above,0.9,0.9,0.0
+ids,Transformer,IG,50,above,1.0,1.0,0.0
+ids,Transformer,IG,100,above,1.0,1.0,0.0
+ids,Transformer,IG,200,above,1.0,1.0,0.0
+ids,Transformer,LIME,25,above,1.0,1.0,0.0
+ids,Transformer,LIME,50,above,1.0,1.0,0.0
+ids,Transformer,LIME,100,above,1.0,1.0,0.0
+ids,Transformer,LIME,200,above,1.0,1.0,0.0
+ids,Transformer,SHAP,25,above,1.0,1.0,0.0
+ids,Transformer,SHAP,50,above,1.0,1.0,0.0
+ids,Transformer,SHAP,100,above,1.0,1.0,0.0
+ids,Transformer,SHAP,200,above,1.0,1.0,0.0
+ids,XGB,Anchors,25,above,1.0,1.0,0.0
+ids,XGB,Anchors,50,above,1.0,1.0,0.0
+ids,XGB,Anchors,100,above,1.0,1.0,0.0
+ids,XGB,Anchors,200,above,1.0,1.0,0.0
+ids,XGB,LIME,25,above,1.0,1.0,0.0
+ids,XGB,LIME,50,above,1.0,1.0,0.0
+ids,XGB,LIME,100,above,1.0,1.0,0.0
+ids,XGB,LIME,200,above,1.0,1.0,0.0
+ids,XGB,SHAP,25,above,1.0,1.0,0.0
+ids,XGB,SHAP,50,above,1.0,1.0,0.0
+ids,XGB,SHAP,100,above,1.0,1.0,0.0
+ids,XGB,SHAP,200,above,1.0,1.0,0.0

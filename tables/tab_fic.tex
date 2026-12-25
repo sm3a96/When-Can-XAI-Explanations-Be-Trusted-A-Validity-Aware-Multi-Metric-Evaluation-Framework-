@@ -1,0 +1,24 @@
+{\color{blue}
+\begin{tabular}{lccccccc}
+\toprule
+ & \multicolumn{3}{c}{\textbf{SHAP--LIME}} & \multicolumn{2}{c}{\textbf{Overlap per flow}} & \multicolumn{2}{c}{\textbf{$\rho_\text{val}$}} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+\textbf{Model} & $\rho$ & 95\% CI & Top 10 & Same & Other & SHAP & LIME \\
+\midrule
+\multicolumn{8}{l}{\textit{CIC-IIoT-2025}} \\
+LR & 0.320 & [0.28, 0.36] & 2 & 0.226 & 0.184 & 0.845 & 0.242 \\
+DT & 0.404 & [0.35, 0.43] & 5 & 0.206 & 0.198 & 0.912 & 0.345 \\
+RF & 0.541 & [0.49, 0.58] & 7 & 0.337 & 0.302 & 0.198 & 0.233 \\
+XGB & 0.470 & [0.38, 0.51] & 5 & 0.252 & 0.232 & 0.716 & 0.515 \\
+Transformer & 0.274 & [0.22, 0.35] & 4 & 0.211 & 0.187 & 0.811 & 0.190 \\
+BiLSTM & 0.347 & [0.28, 0.38] & 3 & 0.125 & 0.114 & 0.876 & 0.402 \\
+\midrule
+\multicolumn{8}{l}{\textit{IDS2025-Balanced}} \\
+LR & 0.541 & [0.44, 0.67] & 5 & 0.293 & 0.283 & 0.543 & 0.365 \\
+DT & 0.448 & [0.39, 0.49] & 7 & 0.269 & 0.267 & 0.866 & 0.382 \\
+RF & 0.670 & [0.63, 0.71] & 6 & 0.263 & 0.250 & 0.784 & 0.452 \\
+XGB & 0.504 & [0.46, 0.54] & 4 & 0.273 & 0.247 & 0.701 & 0.524 \\
+Transformer & 0.508 & [0.47, 0.55] & 5 & 0.275 & 0.259 & 0.635 & 0.311 \\
+BiLSTM & 0.270 & [0.18, 0.32] & 3 & 0.146 & 0.135 & 0.629 & 0.358 \\
+\bottomrule
+\end{tabular}}

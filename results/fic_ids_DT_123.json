@@ -1,0 +1,66 @@
+{
+ "dataset": "ids",
+ "model": "DT",
+ "seed": 123,
+ "methods": [
+  "SHAP",
+  "LIME"
+ ],
+ "pairs": {
+  "SHAP-LIME": {
+   "rho": 0.372080732632677,
+   "top10": 7,
+   "flow_rho": 0.24606343866486824
+  }
+ },
+ "top10_jaccard": {
+  "SHAP-LIME": {
+   "n": 305,
+   "same_flow": 0.24787309804566057,
+   "other_flow": 0.24730966451313605
+  }
+ },
+ "shap_lime_ci": [
+  0.3190360312887168,
+  0.42024662118345457
+ ],
+ "null95": 0.20874092183291837,
+ "perm_importance": {
+  "SHAP": 0.8410876518643358,
+  "LIME": 0.3330893024592088
+ },
+ "perm_top10": {
+  "SHAP": 8,
+  "LIME": 7
+ },
+ "mdi": {
+  "SHAP": 0.8975970880535439,
+  "LIME": 0.3204275956335422
+ },
+ "top10": {
+  "SHAP": [
+   "destination_port",
+   "bwd_packets_per_s",
+   "bwd_packet_length_std",
+   "init_win_bytes_backward",
+   "average_packet_size",
+   "psh_flag_count",
+   "init_win_bytes_forward",
+   "subflow_fwd_bytes",
+   "bwd_iat_min",
+   "total_length_of_fwd_packets"
+  ],
+  "LIME": [
+   "destination_port",
+   "psh_flag_count",
+   "subflow_fwd_bytes",
+   "average_packet_size",
+   "bwd_packets_per_s",
+   "bwd_iat_min",
+   "ece_flag_count",
+   "rst_flag_count",
+   "packet_length_mean",
+   "init_win_bytes_backward"
+  ]
+ }
+}

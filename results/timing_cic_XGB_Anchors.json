@@ -1,0 +1,1 @@
+{"dataset": "cic", "model": "XGB", "method": "Anchors", "device": "CPU (1 core)", "n": 15, "median": 11.243025401607156, "mean": 11.632255432329007, "p95": 18.128887937963007}

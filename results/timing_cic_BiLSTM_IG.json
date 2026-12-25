@@ -1,0 +1,1 @@
+{"dataset": "cic", "model": "BiLSTM", "method": "IG", "device": "NVIDIA RTX A6000", "n": 15, "median": 0.10917254909873009, "mean": 0.24739751033484936, "p95": 0.7063949240371581}

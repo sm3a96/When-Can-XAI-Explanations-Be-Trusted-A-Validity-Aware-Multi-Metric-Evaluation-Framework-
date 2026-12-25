@@ -1,0 +1,76 @@
+dataset,rank,a,b,pred,flows,mean,share,factor
+cic,1,network_ip_length_min,network_tcp_flags_fin_count,benign,60,0.0,0.0,2.0
+cic,1,network_ip_length_min,network_tcp_flags_fin_count,bruteforce,49,0.0,0.0,2.0
+cic,1,network_ip_length_min,network_tcp_flags_fin_count,ddos,48,0.0,0.0,2.0
+cic,1,network_ip_length_min,network_tcp_flags_fin_count,dos,51,0.0003373640647623688,0.00025344954,2.0
+cic,1,network_ip_length_min,network_tcp_flags_fin_count,malware,50,0.0,0.0,2.0
+cic,1,network_ip_length_min,network_tcp_flags_fin_count,mitm,49,0.0,0.0,2.0
+cic,1,network_ip_length_min,network_tcp_flags_fin_count,recon,45,0.0012815624941140413,0.00084952236,2.0
+cic,1,network_ip_length_min,network_tcp_flags_fin_count,web,48,1.4127229452133179,0.998897,2.0
+cic,2,network_time_delta_avg,network_time_delta_min,benign,60,0.10933867516873295,0.1077242,1.9999998042515774
+cic,2,network_time_delta_avg,network_time_delta_min,bruteforce,49,0.16785873319902428,0.13506046,1.9999998042515774
+cic,2,network_time_delta_avg,network_time_delta_min,ddos,48,0.0556112808694309,0.04383211,1.9999998042515774
+cic,2,network_time_delta_avg,network_time_delta_min,dos,51,0.11337346219028945,0.0949445,1.9999998042515774
+cic,2,network_time_delta_avg,network_time_delta_min,malware,50,0.15034048277928627,0.123433806,1.9999998042515774
+cic,2,network_time_delta_avg,network_time_delta_min,mitm,49,0.06363330158653827,0.051199857,1.9999998042515774
+cic,2,network_time_delta_avg,network_time_delta_min,recon,45,0.14834277370051852,0.109614275,1.9999998042515774
+cic,2,network_time_delta_avg,network_time_delta_min,web,48,0.4239992680411969,0.33419085,1.9999998042515774
+cic,3,network_packet_size_min,network_window_size_max,benign,60,0.8697357932782595,0.9950071,2.0000018183942396
+cic,3,network_packet_size_min,network_window_size_max,bruteforce,49,0.0012275065047140335,0.0011468523,2.0000018183942396
+cic,3,network_packet_size_min,network_window_size_max,ddos,48,0.0,0.0,2.0000018183942396
+cic,3,network_packet_size_min,network_window_size_max,dos,51,0.0,0.0,2.0000018183942396
+cic,3,network_packet_size_min,network_window_size_max,malware,50,0.0,0.0,2.0000018183942396
+cic,3,network_packet_size_min,network_window_size_max,mitm,49,0.004085437849514531,0.0038170011,2.0000018183942396
+cic,3,network_packet_size_min,network_window_size_max,recon,45,3.3916769012322034e-05,2.9101448e-05,2.0000018183942396
+cic,3,network_packet_size_min,network_window_size_max,web,48,0.0,0.0,2.0000018183942396
+cic,4,network_tcp_flags_std_deviation,network_time_delta_min,benign,60,0.00810958303295148,0.0103543475,1.9999987316099295
+cic,4,network_tcp_flags_std_deviation,network_time_delta_min,bruteforce,49,0.052068423985851216,0.05429296,1.9999987316099295
+cic,4,network_tcp_flags_std_deviation,network_time_delta_min,ddos,48,0.016976783461359113,0.01734082,1.9999987316099295
+cic,4,network_tcp_flags_std_deviation,network_time_delta_min,dos,51,0.004514802177986625,0.0048998403,1.9999987316099295
+cic,4,network_tcp_flags_std_deviation,network_time_delta_min,malware,50,0.02885385635459375,0.0307006,1.9999987316099295
+cic,4,network_tcp_flags_std_deviation,network_time_delta_min,mitm,49,0.017634667448195314,0.01838808,1.9999987316099295
+cic,4,network_tcp_flags_std_deviation,network_time_delta_min,recon,45,0.8607308174249515,0.8242384,1.9999987316099295
+cic,4,network_tcp_flags_std_deviation,network_time_delta_min,web,48,0.038949833695438585,0.039785042,1.9999987316099295
+cic,5,network_tcp_flags_fin_count,network_time_delta_min,benign,60,0.0,0.0,1.9999997375084884
+cic,5,network_tcp_flags_fin_count,network_time_delta_min,bruteforce,49,0.0038730992974592942,0.0041788802,1.9999997375084884
+cic,5,network_tcp_flags_fin_count,network_time_delta_min,ddos,48,0.0004670913882326128,0.00049368315,1.9999997375084884
+cic,5,network_tcp_flags_fin_count,network_time_delta_min,dos,51,0.0019192067948519775,0.0021552476,1.9999997375084884
+cic,5,network_tcp_flags_fin_count,network_time_delta_min,malware,50,0.002507578485293146,0.002760767,1.9999997375084884
+cic,5,network_tcp_flags_fin_count,network_time_delta_min,mitm,49,0.0,0.0,1.9999997375084884
+cic,5,network_tcp_flags_fin_count,network_time_delta_min,recon,45,0.002678800255518919,0.0026543492,1.9999997375084884
+cic,5,network_tcp_flags_fin_count,network_time_delta_min,web,48,0.9345525468690751,0.98775715,1.9999997375084884
+ids,1,destination_port,init_win_bytes_backward,benign,53,0.2246124726198117,0.18439251,1.99999971841248
+ids,1,destination_port,init_win_bytes_backward,botnet ares,49,0.8518853180252391,0.6465628,1.99999971841248
+ids,1,destination_port,init_win_bytes_backward,brute force,50,0.12043554875349162,0.09327349,1.99999971841248
+ids,1,destination_port,init_win_bytes_backward,dos/ddos,51,0.04808833518083176,0.03798774,1.99999971841248
+ids,1,destination_port,init_win_bytes_backward,infiltration,3,0.0074486721995643025,0.00034612554,1.99999971841248
+ids,1,destination_port,init_win_bytes_backward,portscan,50,0.0,0.0,1.99999971841248
+ids,1,destination_port,init_win_bytes_backward,web attack,49,0.04932586899316315,0.037437286,1.99999971841248
+ids,2,destination_port,bwd_iat_min,benign,53,0.027569629765397292,0.027708817,2.0000001723697944
+ids,2,destination_port,bwd_iat_min,botnet ares,49,1.0304836922896015,0.9575212,2.0000001723697944
+ids,2,destination_port,bwd_iat_min,brute force,50,0.007272558913570768,0.0068955426,2.0000001723697944
+ids,2,destination_port,bwd_iat_min,dos/ddos,51,1.8652164515063434e-05,1.8038923e-05,2.0000001723697944
+ids,2,destination_port,bwd_iat_min,infiltration,3,0.05657649527826069,0.003218611,2.0000001723697944
+ids,2,destination_port,bwd_iat_min,portscan,50,0.004553302117962426,0.0043172548,2.0000001723697944
+ids,2,destination_port,bwd_iat_min,web attack,49,0.0003448743379346857,0.0003204558,2.0000001723697944
+ids,3,flow_duration,flow_iat_max,benign,53,0.03190873513948173,0.044161867,1.9999981011025236
+ids,3,flow_duration,flow_iat_max,botnet ares,49,0.011166796661778517,0.014288502,1.9999981011025236
+ids,3,flow_duration,flow_iat_max,brute force,50,0.0,0.0,1.9999981011025236
+ids,3,flow_duration,flow_iat_max,dos/ddos,51,0.6825240926736995,0.90897125,1.9999981011025236
+ids,3,flow_duration,flow_iat_max,infiltration,3,0.0,0.0,1.9999981011025236
+ids,3,flow_duration,flow_iat_max,portscan,50,0.008416579495744767,0.010989239,1.9999981011025236
+ids,3,flow_duration,flow_iat_max,web attack,49,0.016872389986374782,0.021589108,1.9999981011025236
+ids,4,max_packet_length,init_win_bytes_backward,benign,53,0.0015713021689522067,0.0029112434,1.9999996822446997
+ids,4,max_packet_length,init_win_bytes_backward,botnet ares,49,0.0,0.0,1.9999996822446997
+ids,4,max_packet_length,init_win_bytes_backward,brute force,50,0.0,0.0,1.9999996822446997
+ids,4,max_packet_length,init_win_bytes_backward,dos/ddos,51,0.0,0.0,1.9999996822446997
+ids,4,max_packet_length,init_win_bytes_backward,infiltration,3,0.0,0.0,1.9999996822446997
+ids,4,max_packet_length,init_win_bytes_backward,portscan,50,0.0,0.0,1.9999996822446997
+ids,4,max_packet_length,init_win_bytes_backward,web attack,49,0.5820963053946316,0.9970888,1.9999996822446997
+ids,5,flow_duration,fwd_packet_length_mean,benign,53,0.0,0.0,1.9999985529791706
+ids,5,flow_duration,fwd_packet_length_mean,botnet ares,49,0.0,0.0,1.9999985529791706
+ids,5,flow_duration,fwd_packet_length_mean,brute force,50,0.0,0.0,1.9999985529791706
+ids,5,flow_duration,fwd_packet_length_mean,dos/ddos,51,3.018179631009732e-05,5.4453765e-05,1.9999985529791706
+ids,5,flow_duration,fwd_packet_length_mean,infiltration,3,0.0,0.0,1.9999985529791706
+ids,5,flow_duration,fwd_packet_length_mean,portscan,50,0.5618684398985113,0.9938418,1.9999985529791706
+ids,5,flow_duration,fwd_packet_length_mean,web attack,49,0.003521163961416707,0.0061037256,1.9999985529791706

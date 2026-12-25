@@ -1,0 +1,19 @@
+{\color{blue}
+\begin{tabular}{lcccccccc}
+\toprule
+ & \multicolumn{4}{c}{\textbf{CIC-IIoT-2025}} & \multicolumn{4}{c}{\textbf{IDS2025-Balanced}} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-9}
+\textbf{Model} & SHAP & LIME & IG & Attention & SHAP & LIME & IG & Attention \\
+\midrule
+LR & \textbf{0.669} & 0.571$^\dagger$ & -- & -- & \textbf{0.854}$^\dagger$ & 0.760$^\dagger$ & -- & -- \\
+DT & \textbf{0.659} & 0.561$^\dagger$ & -- & -- & 0.876 & \textbf{0.926} & -- & -- \\
+RF & \textbf{0.606}$^\dagger$ & 0.586$^\dagger$ & -- & -- & \textbf{0.878} & 0.871 & -- & -- \\
+XGB & \textbf{0.735} & 0.614$^\dagger$ & -- & -- & \textbf{0.888} & 0.876 & -- & -- \\
+Transformer & 0.670 & 0.512$^\dagger$ & 0.583$^\dagger$ & \textbf{0.719} & 0.871 & 0.882 & \textbf{0.898} & 0.896 \\
+BiLSTM & 0.618$^\dagger$ & 0.257$^\dagger$ & \textbf{0.630}$^\dagger$ & 0.621$^\dagger$ & 0.883 & \textbf{0.885} & 0.854 & 0.825$^\dagger$ \\
+\midrule
+Random features, mean & \multicolumn{4}{c}{0.502} & \multicolumn{4}{c}{0.763} \\
+Random features, 95th percentile & \multicolumn{4}{c}{0.631} & \multicolumn{4}{c}{0.848} \\
+All Tier-1 and Tier-2 & \multicolumn{4}{c}{0.710} & \multicolumn{4}{c}{0.906} \\
+\bottomrule
+\end{tabular}}

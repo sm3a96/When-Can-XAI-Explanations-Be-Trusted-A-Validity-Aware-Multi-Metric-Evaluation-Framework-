@@ -1,0 +1,22 @@
+{\color{blue}
+\begin{tabular}{lccccc}
+\toprule
+\textbf{Model} & \textbf{SHAP} & \textbf{LIME} & \textbf{IG} & \textbf{Attention} & \textbf{Anchors} \\
+\midrule
+\multicolumn{6}{l}{\textit{CIC-IIoT-2025}} \\
+LR & \textbf{0.457} (1.90) & 0.250 (0.89) & -- & -- & 0.282 (1.29) \\
+DT & \textbf{0.561} (1.95) & 0.346 (0.96) & -- & -- & 0.140 (0.44) \\
+RF & \textbf{0.365} (2.45) & 0.241 (1.36) & -- & -- & 0.104 (0.71) \\
+XGB & \textbf{0.571} (2.34) & 0.305 (1.09) & -- & -- & 0.106 (0.53) \\
+Transformer & \textbf{0.489} (1.56) & 0.344 (1.04) & 0.286 (0.87) & 0.200 (0.62) & 0.146 (0.59) \\
+BiLSTM & \textbf{0.221} (0.68) & 0.137 (0.42) & $-$0.002$^\dagger$ ($-$0.01) & $-$0.012$^\dagger$ ($-$0.04) & 0.030$^\dagger$ (0.14) \\
+\midrule
+\multicolumn{6}{l}{\textit{IDS2025-Balanced}} \\
+LR & \textbf{0.436} (2.62) & 0.322 (1.52) & -- & -- & 0.247 (1.48) \\
+DT & \textbf{0.509} (1.62) & 0.375 (1.02) & -- & -- & 0.291 (0.79) \\
+RF & \textbf{0.362} (1.60) & 0.252 (1.15) & -- & -- & 0.075 (0.51) \\
+XGB & \textbf{0.665} (2.32) & 0.523 (1.69) & -- & -- & 0.273 (0.93) \\
+Transformer & \textbf{0.576} (1.89) & 0.492 (1.49) & 0.224 (0.64) & 0.476 (1.55) & 0.302 (0.92) \\
+BiLSTM & 0.188 (0.50) & \textbf{0.212} (0.61) & 0.014$^\dagger$ (0.03) & $-$0.069$^\dagger$ ($-$0.18) & 0.004$^\dagger$ (0.01) \\
+\bottomrule
+\end{tabular}}

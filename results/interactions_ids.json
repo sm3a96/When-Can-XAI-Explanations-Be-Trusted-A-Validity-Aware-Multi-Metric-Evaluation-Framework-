@@ -1,0 +1,77 @@
+{
+ "dataset": "ids",
+ "n": 305,
+ "pairs": [
+  {
+   "a": "destination_port",
+   "b": "init_win_bytes_backward",
+   "strength": 0.2116735726594925,
+   "rank_a": 1,
+   "rank_b": 2
+  },
+  {
+   "a": "destination_port",
+   "b": "bwd_iat_min",
+   "strength": 0.172897607088089,
+   "rank_a": 1,
+   "rank_b": 9
+  },
+  {
+   "a": "flow_duration",
+   "b": "flow_iat_max",
+   "strength": 0.12555620074272156,
+   "rank_a": 3,
+   "rank_b": 14
+  },
+  {
+   "a": "max_packet_length",
+   "b": "init_win_bytes_backward",
+   "strength": 0.09379015117883682,
+   "rank_a": 15,
+   "rank_b": 2
+  },
+  {
+   "a": "flow_duration",
+   "b": "fwd_packet_length_mean",
+   "strength": 0.09268032014369965,
+   "rank_a": 3,
+   "rank_b": 29
+  },
+  {
+   "a": "destination_port",
+   "b": "init_win_bytes_forward",
+   "strength": 0.09172410517930984,
+   "rank_a": 1,
+   "rank_b": 4
+  },
+  {
+   "a": "fwd_iat_std",
+   "b": "bwd_iat_std",
+   "strength": 0.0896831750869751,
+   "rank_a": 24,
+   "rank_b": 12
+  },
+  {
+   "a": "destination_port",
+   "b": "bwd_packets_per_s",
+   "strength": 0.08690334111452103,
+   "rank_a": 1,
+   "rank_b": 7
+  },
+  {
+   "a": "flow_duration",
+   "b": "bwd_packets_per_s",
+   "strength": 0.08584834635257721,
+   "rank_a": 3,
+   "rank_b": 7
+  },
+  {
+   "a": "destination_port",
+   "b": "min_packet_length",
+   "strength": 0.0780254378914833,
+   "rank_a": 1,
+   "rank_b": 18
+  }
+ ],
+ "share_offdiag": 0.4993809163570404
+}

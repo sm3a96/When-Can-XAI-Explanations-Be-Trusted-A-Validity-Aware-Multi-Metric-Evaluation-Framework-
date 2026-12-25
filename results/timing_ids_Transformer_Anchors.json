@@ -1,0 +1,1 @@
+{"dataset": "ids", "model": "Transformer", "method": "Anchors", "device": "NVIDIA RTX A6000", "n": 15, "median": 28.94416637904942, "mean": 31.530976930101, "p95": 52.18938271608203}

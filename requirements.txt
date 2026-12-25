@@ -12,4 +12,4 @@ lime==0.2.0.1
 anchor-exp==0.0.2.0
 captum==0.9.0
 matplotlib==3.8.4
-seaborn==0.13.2
+pyarrow==23.0.1
